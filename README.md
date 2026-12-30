@@ -5,6 +5,7 @@ k1adxm@void-btw ~ > whoami
 > **Adem Goumiri ('k1adxm')**
 
 I am a 16yo Linux systems & hardware technician · Self-directed developer from Tizi Ouzou, Algeria.
+
 I am intrested in hands-on work across bare-metal Linux administration, homelab infrastructure, PC hardware repair, and embedded systems.
 
 ---
