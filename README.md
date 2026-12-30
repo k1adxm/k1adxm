@@ -1,4 +1,8 @@
-Adem Goumiri (`k1adxm`)
+
+```bash
+k1adxm@void-btw ~ > whoami
+```
+> **Adem Goumiri ('k1adxm')**
 
 I am a 16yo linux systems & hardware technician · Self-directed developer from Tizi Ouzou, Algeria
 
@@ -16,6 +20,8 @@ Hands-on work across bare-metal Linux administration, homelab infrastructure, sm
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
+My OS and Window Managers experance
+
 <!-- OS & Window Managers -->
 ![Void Linux](https://img.shields.io/badge/Void%20Linux-478061?style=for-the-badge&logo=linux&logoColor=white)
 ![Alpine Linux](https://img.shields.io/badge/Alpine%20Linux-0D597F?style=for-the-badge&logo=alpinelinux&logoColor=white)
@@ -23,7 +29,6 @@ Hands-on work across bare-metal Linux administration, homelab infrastructure, sm
 ![NixOS](https://img.shields.io/badge/NIXOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
 ![i3](https://img.shields.io/badge/i3-222222?style=for-the-badge&logo=i3&logoColor=white)
-![Sway](https://img.shields.io/badge/Sway-24292E?style=for-the-badge&logo=sway&logoColor=white)
 
 <!-- Tools, Browsers & Hardware -->
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
