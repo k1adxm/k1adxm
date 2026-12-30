@@ -41,4 +41,4 @@ I work on Hands-on work across bare-metal Linux administration, homelab infrastr
  k1adxm@void-btw ~ > cat Contacts.conf/
 ```
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adem-goumiri-75529b421/)
-[![Proton Mail](https://img.shields.io/badge/Proton%20Mail-%238B89CC.svg?logo=protonmail&logoColor=white)](mailto:ademgoumiri@proton.me)
+[![Proton Mail](https://img.shields.io/badge/Proton%20Mail-%238B89CC.svg?logo=protonmail&logoColor=white) ademgoumiri@proton.me
