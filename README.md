@@ -27,15 +27,11 @@ I am intrested in hands-on work across bare-metal Linux administration, homelab 
 
 
 ```bash
- k1adxm@void-btw ~ > ls -la OS and Window Managers experience/
+ k1adxm@void-btw ~ > ls -la OS
 ```
 
 ![Void Linux](https://img.shields.io/badge/Void%20Linux-478061?style=for-the-badge&logo=linux&logoColor=white)
 ![Alpine Linux](https://img.shields.io/badge/Alpine%20Linux-0D597F?style=for-the-badge&logo=alpinelinux&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![NixOS](https://img.shields.io/badge/NIXOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
-![i3](https://img.shields.io/badge/i3-222222?style=for-the-badge&logo=i3&logoColor=white)
 
 
 ```bash
